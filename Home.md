@@ -55,7 +55,7 @@ console.log(myFunction());
 
 ## IIFE
 
-Immediately-Invoked Function Expression
+_Immediately-Invoked Function Expression (ES5)_
 
 ```
 IIFE
