@@ -49,6 +49,29 @@ console.log(myFunction());
 ## Closures
 ---
 
+Closure Scope Chain:
+
+* Global Scope
+* Function Scope
+* Local Scope
+
+```
+* global scope
+var x = 1;
+function one(a){
+  return function two(b){
+    return function three(c){
+      * outer functions scope
+      return function four(d){
+        * local scope
+        return a + b + c + d + e;
+      }
+    }
+  }
+}
+```
+
+
 [⏫](#javascript)
 
 ---
