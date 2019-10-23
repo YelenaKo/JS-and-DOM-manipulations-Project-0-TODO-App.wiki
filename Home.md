@@ -91,11 +91,13 @@ alert(sum2) // 61
 ## IIFE
 
 _Immediately-Invoked Function Expression (ES5)_
+```
+(function () {...})();
+```
 
 ```
-*IIFE
 let iife = (function () {  
-    var a = "···"
+    var a = "Immediately-Invoked Function Expression"
     return a
 }()); 
 
