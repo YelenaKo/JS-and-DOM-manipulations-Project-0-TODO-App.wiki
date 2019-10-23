@@ -56,19 +56,30 @@ Closure Scope Chain:
 * Local Scope
 
 ```
-* global scope
-var x = 1;
-function one(a){
-  return function two(b){
-    return function three(c){
-      * outer functions scope
-      return function four(d){
-        * local scope
-        return a + b + c + d + e;
-      }
-    }
-  }
-}
+                                       
+* global scope                          │
+var x = 1;                              │
+                                        │
+function one(a){                        │
+    return function two(b){           ┐ │
+                                      │ │
+      * outer functions scope  ⇧      │ │
+                                      │ │
+        return function three(b){   ┐ │ │
+                                    │ │ │
+        * local scope   ⇧           │ │ │
+        return a + b + c + x;       │ │ │
+        }                           ┘ │ │
+    }                                 ┘ │
+}                                       │
+                                        │
+            
+let sum = one(10);
+let sum1 = sum(20);
+let sum2 = sum1(30);
+
+alert(sum2) // 61
+
 ```
 
 
