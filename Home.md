@@ -65,7 +65,7 @@ function one(a){               ⇧        │
                                       │ │
       * outer functions scope  ⇧      │ │
                                       │ │
-        return function three(b){   ┐ │ │
+        return function three(c){   ┐ │ │
                                     │ │ │
         * local scope   ⇪           │ │ │
         return a + b + c + x;       │ │ │
@@ -73,12 +73,16 @@ function one(a){               ⇧        │
     }                                 ┘ │
 }                                       │
                                         ↓
-                                         
-let sum = one(10);     ⇩ |
-let sum1 = sum(20);    ⇩ | *Execution Stack
-let sum2 = sum1(30);   ⇩ |
 
-alert(sum2) // 61
+* Execution Stack  
+                                      
+let sum1 = one(10);    ↑ ↓  //removes from call stack when it complete
+let sum2 = sum1(20);   ↑ ↓  //removes from call stack when it complete
+let sum3 = sum2(30);     ↓
+
+console.log(sum1)  // function two(){return function three(){...}}
+console.log(sum2)  // function three() {}
+console.log(sum3)  // 61
 
 ```
 [⏫](#javascript)
