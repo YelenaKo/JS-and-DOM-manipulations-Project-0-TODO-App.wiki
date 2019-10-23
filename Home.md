@@ -114,10 +114,10 @@ console.log(iife);
 > _The first-class function can be returned as a result of another function, can be passed as an argument to another function, and can be assigned to a variable, object, or array_
 
 ```
-let functionAsVariable = function asVariable(){
+let firstClassFunction = function asVariable(){
   alert("hi!")
 }
-functionAsVariable();
+firstClassFunction();
 ```
 ---
 [⏫](#javascript)
