@@ -54,7 +54,7 @@ The Closure Scope Chain is:
 * Local Scope
 
 Execution Stack: 
-> A function gets added to call stack when it invokes by other function and removes from call stack when it complete, another continues existing in call stack until completing
+> A function gets added to call stack when it invokes by other function and removed from call stack when it complete, another continues existing in call stack until completing
 
 ```                                      
 * global scope                          
@@ -76,8 +76,8 @@ function one(a){               ⇧        │
 
 * Execution Stack  
                                       
-let sum1 = one(10);    ↱ ↴  //removes from call stack when complete
-let sum2 = sum1(20);   ↑ │  //removes from call stack when complete
+let sum1 = one(10);    ↱ ↴  //removed from call stack when complete
+let sum2 = sum1(20);   ↑ │  //removed from call stack when complete
 let sum3 = sum2(30);     ↓
 
 console.log(sum1)  // function two(){return function three(){...}}
