@@ -7,7 +7,7 @@
 * Event Loop
 * Callbacks
 * Promises
-* Asinc/Await
+* Async/Await
 * this
 ---
 ## New in ES6 ( ECMAScript 6 )
