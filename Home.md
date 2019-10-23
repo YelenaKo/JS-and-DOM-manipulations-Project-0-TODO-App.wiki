@@ -1,10 +1,9 @@
 # JavaScript
 
 * [ES6](#new-in-es6--ecmascript-6-)
-* [Closures](#closures)
+* [Closures and Execution Stack](#closures-and-execution-stack)
 * [IIFE](#iife)
 * [First-Class Functions](#first-class-function)
-* Execution Stack
 * Event Loop
 * Callbacks
 * Promises
@@ -44,7 +43,7 @@ console.log(myFunction()); // 3
 
 ---
 
-## Closures
+## Closures and Execution Stack
 
 > _A closure is a first-class function with references to its lexical environment (a lifetime from declaration to the end)_
 
@@ -54,9 +53,12 @@ The Closure Scope Chain is:
 * Outer Functions Scope
 * Local Scope
 
+Execution Stack: 
+> A function gets added to call stack when it invokes by other function and removes from call stack when it complete, another continues existing in call stack until completing
+
 ```                                      
-* global scope                          │
-var x = 1;                              │
+* global scope                          
+let x = 1;                              ↑
                                         │
 function one(a){               ⇧        │
     return function two(b){           ┐ │
@@ -70,11 +72,11 @@ function one(a){               ⇧        │
         }                           ┘ │ │
     }                                 ┘ │
 }                                       │
-                                        │
-            
-let sum = one(10);
-let sum1 = sum(20);
-let sum2 = sum1(30);
+                                        ↓
+                                         
+let sum = one(10);     ⇩ |
+let sum1 = sum(20);    ⇩ | *Execution Stack
+let sum2 = sum1(30);   ⇩ |
 
 alert(sum2) // 61
 
