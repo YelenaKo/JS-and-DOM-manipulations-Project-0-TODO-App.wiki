@@ -46,7 +46,7 @@ console.log(myFunction()); // 3
 
 ## Closures
 
-> _A closure is a first-class function with references to its lexical environment_
+> _A closure is a first-class function with references to its lexical environment (a lifetime from declaration to the end)_
 
 The Closure Scope Chain is:
 
