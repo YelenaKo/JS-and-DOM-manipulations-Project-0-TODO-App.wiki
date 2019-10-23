@@ -122,7 +122,7 @@ function secondFunction(arg1, arg2){
   console.log(arg1 + arg2 + "!")
 }
 
-secondFunction( "Function can be passed ", asArgument(), ) 
+secondFunction( "Function can be passed ", asArgument() ) 
                   //Function can be passed as an argument! 
 
 ```
