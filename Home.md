@@ -38,7 +38,7 @@ let user = new User("Bob");
 function myFunction(a = 1, b = 2) {
   return a + b;
 }
-console.log(myFunction());
+console.log(myFunction()); // 3
 ```
 [⏫](#javascript)
 
@@ -96,7 +96,8 @@ let iife = (function () {
     return a
 }()); 
 
-console.log(iife);
+console.log(iife); // Immediately-Invoked Function Expression 
+
 ```
 
 [⏫](#javascript)
@@ -110,7 +111,19 @@ console.log(iife);
 let firstClassFunction = function asVariable(){
   alert("hi!")
 }
-firstClassFunction();
+firstClassFunction(); // hi!
+```
+```
+function asArgument(){
+  let msg ="as an argument" 
+  return(msg) 
+}
+function secondFunction(arg1, arg2){ 
+  console.log(arg1 + arg2 + "!")
+}
+
+secondFunction( "Function can be passed ", asArgument(), ) //Function can be passed as an argument! 
+
 ```
 [⏫](#javascript)
 
