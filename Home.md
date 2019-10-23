@@ -91,7 +91,7 @@ _Immediately-Invoked Function Expression (ES5)_
 ```
 
 ```
-let iife = (function () {  
+var iife = (function () {  
     var a = "Immediately-Invoked Function Expression"
     return a
 }()); 
