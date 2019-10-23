@@ -40,14 +40,12 @@ function myFunction(a = 1, b = 2) {
 }
 console.log(myFunction());
 ```
----
-
 [⏫](#javascript)
 
 ---
 
 ## Closures
----
+
 > _A closure is a first-class function with references to its lexical environment_
 
 The Closure Scope Chain is:
@@ -56,8 +54,7 @@ The Closure Scope Chain is:
 * Outer Functions Scope
 * Local Scope
 
-```
-                                       
+```                                      
 * global scope                          │
 var x = 1;                              │
                                         │
@@ -82,8 +79,6 @@ let sum2 = sum1(30);
 alert(sum2) // 61
 
 ```
-
-
 [⏫](#javascript)
 
 ---
@@ -103,13 +98,11 @@ let iife = (function () {
 
 console.log(iife);
 ```
----
+
 [⏫](#javascript)
 
 ---
-
 ## First-Class Function
----
 
 > _The first-class function can be returned as a result of another function, can be passed as an argument to another function, and can be assigned to a variable, object, or array_
 
@@ -119,7 +112,6 @@ let firstClassFunction = function asVariable(){
 }
 firstClassFunction();
 ```
----
 [⏫](#javascript)
 
 ---
