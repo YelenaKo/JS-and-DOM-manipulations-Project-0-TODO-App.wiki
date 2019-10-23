@@ -3,7 +3,7 @@
 * [ES6](#new-in-es6--ecmascript-6-)
 * [Closures](#closures)
 * [IIFE](#iife)
-* First-Class Functions
+* [First-Class Functions](#first-class-function)
 * Execution Stack
 * Event Loop
 * Callbacks
@@ -48,11 +48,12 @@ console.log(myFunction());
 
 ## Closures
 ---
+> _A closure is a first-class function with references to its lexical environment_
 
-Closure Scope Chain:
+The Closure Scope Chain is:
 
 * Global Scope
-* Function Scope
+* Outer Functions Scope
 * Local Scope
 
 ```
@@ -60,14 +61,14 @@ Closure Scope Chain:
 * global scope                          │
 var x = 1;                              │
                                         │
-function one(a){                        │
+function one(a){               ⇧        │
     return function two(b){           ┐ │
                                       │ │
       * outer functions scope  ⇧      │ │
                                       │ │
         return function three(b){   ┐ │ │
                                     │ │ │
-        * local scope   ⇧           │ │ │
+        * local scope   ⇪           │ │ │
         return a + b + c + x;       │ │ │
         }                           ┘ │ │
     }                                 ┘ │
@@ -98,6 +99,22 @@ IIFE
 }()); 
 
 console.log(tmp);
+```
+---
+[⏫](#javascript)
+
+---
+
+## First-Class Function
+---
+
+> _The first-class function can be returned as a result of another function, can be passed as an argument to another function, and can be assigned to a variable, object, or array_
+
+```
+let functionAsVariable = function asVariable(){
+  alert("hi!")
+}
+functionAsVariable();
 ```
 ---
 [⏫](#javascript)
