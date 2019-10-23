@@ -76,8 +76,8 @@ function one(a){               ⇧        │
 
 * Execution Stack  
                                       
-let sum1 = one(10);    ↑ ↓  //removes from call stack when it complete
-let sum2 = sum1(20);   ↑ ↓  //removes from call stack when it complete
+let sum1 = one(10);    ↱ ↴  //removes from call stack when complete
+let sum2 = sum1(20);   ↑ │  //removes from call stack when complete
 let sum3 = sum2(30);     ↓
 
 console.log(sum1)  // function two(){return function three(){...}}
