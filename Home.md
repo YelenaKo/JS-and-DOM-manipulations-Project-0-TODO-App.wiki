@@ -39,7 +39,7 @@ function myFunction(a = 1, b = 2) {
 }
 console.log(myFunction()); // 3
 ```
-[⏫](#javascript)
+[▲](#javascript)
 
 ---
 
