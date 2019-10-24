@@ -85,7 +85,7 @@ console.log(sum2)  // function three() {}
 console.log(sum3)  // 61
 
 ```
-[⏫](#javascript)
+[▲](#javascript)
 
 ---
 
@@ -106,7 +106,7 @@ console.log(iife); // Immediately-Invoked Function Expression
 
 ```
 
-[⏫](#javascript)
+[▲](#javascript)
 
 ---
 ## First-Class Function
@@ -132,6 +132,6 @@ secondFunction( "Function can be passed ", asArgument() )
                   //Function can be passed as an argument! 
 
 ```
-[⏫](#javascript)
+[▲](#javascript)
 
 ---
