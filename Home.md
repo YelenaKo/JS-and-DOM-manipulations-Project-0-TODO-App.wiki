@@ -72,7 +72,7 @@ The Closure Scope Chain is:
 * Local Scope
 
 Execution Stack: 
-> A function gets added to call stack when it is being invoked by another function and gets removed from call stack when is completed, another function continues to exist in call stack until completion
+> _A function gets added to call stack when it is being invoked by another function and gets removed from call stack when is completed, another function continues to exist in call stack until completion_
 
 ```                                      
 * global scope                          
@@ -108,6 +108,12 @@ console.log(sum3)  // 61
 ---
 
 ## Prototypes
+
+> _A prototype ` [[Prototype]] ` is an internal and hidden property (another object or null) of an object that allows adding new methods and properties to your object constructor_
+
+> _` __proto__ ` is a  getter/setter for ` [[Prototype]] `, in other words, we can use ` __proto __ ` to access to  ` [[Prototype]] ` property of another object_
+
+> _` .prototype ` is a constructor property (an object or null)  and adds properties or methods to an object._
 
 [▲ Page Up](#javascript)
 
