@@ -1,14 +1,32 @@
+### [◁◁ Cheat Sheets Home page](https://github.com/YelenaKo/cheat-sheets) 
+
+---
+
 # JavaScript
 
-* [ES6](#new-in-es6--ecmascript-6-)
-* [Closures and Execution Stack](#closures-and-execution-stack)
-* [IIFE](#iife)
-* [First-Class Functions](#first-class-function)
-* Event Loop
-* Callbacks
-* Promises
-* Async/Await
-* this
+_[ # ES6](#new-in-es6--ecmascript-6-)_
+
+_[ # Closures and Execution Stack](#closures-and-execution-stack)_
+
+_[ # Prototypes](#prototypes)_
+
+_[ # Functions](#functions)_
+
+   * _[IIFE](#iife)_
+   * _[First-Class Functions](#first-class-function)_
+
+
+
+_# Event Loop_
+
+_# Callbacks_
+
+_# Promises_
+
+_# Async/Await_
+
+_# this_
+
 ---
 ## New in ES6 ( ECMAScript 6 )
 
@@ -39,7 +57,7 @@ function myFunction(a = 1, b = 2) {
 }
 console.log(myFunction()); // 3
 ```
-[▲](#javascript)
+[▲ Page Up](#javascript)
 
 ---
 
@@ -85,11 +103,18 @@ console.log(sum2)  // function three() {}
 console.log(sum3)  // 61
 
 ```
-[▲](#javascript)
+[▲ Page Up](#javascript)
 
 ---
 
-## IIFE
+## Prototypes
+
+[▲ Page Up](#javascript)
+
+---
+## Functions
+
+### IIFE
 
 _Immediately-Invoked Function Expression (ES5)_
 ```
@@ -106,10 +131,10 @@ console.log(iife); // Immediately-Invoked Function Expression
 
 ```
 
-[▲](#javascript)
+[▲ Page Up](#javascript)
 
 ---
-## First-Class Function
+### First-Class Function
 
 > _The first-class function can be returned as a result of another function, can be passed as an argument to another function, and can be assigned to a variable, object, or array_
 
@@ -132,6 +157,9 @@ secondFunction( "Function can be passed ", asArgument() )
                   //Function can be passed as an argument! 
 
 ```
-[▲](#javascript)
+[▲ Page Up](#javascript)
 
+---
+
+### [◁◁ Cheat Sheets Home page](https://github.com/YelenaKo/cheat-sheets) 
 ---
