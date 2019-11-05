@@ -4,7 +4,13 @@
 
 # JavaScript
 
-_[ # ES6](#new-in-es6--ecmascript-6-)_
+_[ # ES6](#new-in-es6)_
+
+   * _[let, const](#let-const)_
+   * _[Default parameter values](#default-parameter-values)_
+   * _[for...of / for...in](#forof-iterable-objects-like-string-or-array--forin-object)_
+   * _[Arrow Functions](#arrow-functions)_
+   * _[Classes](#classes)_
 
 _[ # Closures and Execution Stack](#closures-and-execution-stack)_
 
@@ -28,10 +34,66 @@ _# Async/Await_
 _# this_
 
 ---
-## New in ES6 ( ECMAScript 6 )
+## New in ES6
+### ( ECMAScript 6 - ECMAScript 2015 )
 
-* let, const
-* Arrow Functions
+### **let, const**
+```
+let a = "string";
+let b = 5, c = 6, d =7;
+let e = 8, 
+    f = 9, 
+    g =10;
+const x = "x";
+console.log(a, b, c, d, e, f, g, x)
+// string 5 6 7 8 9 10 x
+```
+
+### Default parameter values
+```
+function myFunction(a = 1, b = 2) {
+  return a + b;
+}
+console.log(myFunction()); // 3
+```
+
+### **for...of** (iterable objects like String or Array) / **for...in** (object)
+
+```
+const word = "Hello";
+
+for (const letter of word) {
+  console.log(letter);
+}
+    // H
+    // e
+    // l
+    // l
+    // o
+```
+```
+const numbers = new Map([['one', 1], ['two', 2], ['three', 3]]);
+
+for (const [key, value] of numbers) {
+  console.log(value);
+}
+    // 1
+    // 2
+    // 3
+```
+```
+const object = {one: 1, two: 2, three: 3};
+
+for (const number in object) {  
+    console.log(object[number] + ' - ' + number);
+
+}
+    // 1 - one
+    // 2 - two
+    // 3 - three
+```
+
+###  Arrow Functions
 ```
 ES5
 var x = function(a, b) {
@@ -41,7 +103,7 @@ var x = function(a, b) {
 ES6
 const sum = (a, b) => a + y;
 ```
-* Classes
+### Classes
 ```
 class User {
   constructor(name) {
@@ -50,13 +112,7 @@ class User {
 }
 let user = new User("Bob");
 ```
-* Default parameter values
-```
-function myFunction(a = 1, b = 2) {
-  return a + b;
-}
-console.log(myFunction()); // 3
-```
+
 [▲ Page Up](#javascript)
 
 ---
