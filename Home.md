@@ -206,9 +206,10 @@ function OfficeUser (name, group) {  |    class OfficeUser {
                                      |          }
                                      |     }
 
-OfficeUser.prototype.access = "yes";
-var manager = new OfficeUser("Bob", "office")
-console.log(manager.access)     // yes
+OfficeUser.prototype.access = false;
+let manager = new OfficeUser("Bob", "office")
+manager.access = true
+console.log(manager.access)    // true
 ```
 
 [▲ Page Up](#javascript)
