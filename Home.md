@@ -11,6 +11,7 @@ _[ # ES6](#new-in-es6)_
    * _[for...of / for...in](#forof-iterable-objects-like-string-or-array--forin-object)_
    * _[Arrow Functions](#arrow-functions)_
    * _[Classes](#classes)_
+   * _[getPrototypeOf / setPrototypeOf](#prototypes)_
 
 _[ # Closures and Execution Stack](#closures-and-execution-stack)_
 
@@ -167,7 +168,7 @@ console.log(sum3)  // 61
 
 > _A prototype ` [[Prototype]] ` is an internal and hidden property (another object or null) of an object that allows adding new methods and properties to your object constructor_
 
-> _` __proto__ ` is a  getter/setter for ` [[Prototype]] `, in other words, we can use ` __proto __ ` to access to  ` [[Prototype]] ` property of another object_
+> _` __proto__ ` is a  getter/setter for ` [[Prototype]] `, in other words, we can use ` __proto __ ` to access to  ` [[Prototype]] ` property of another object. Later, `Object.setPrototypeOf` and `Object.getPrototypeOf` were added and `__proto__` was replaced_ 
 
 > _` .prototype ` is a constructor property (an object or null)  and adds properties or methods to an object._
 
