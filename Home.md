@@ -168,9 +168,48 @@ console.log(sum3)  // 61
 
 > _A prototype ` [[Prototype]] ` is an internal and hidden property (another object or null) of an object that allows adding new methods and properties to your object constructor_
 
-> _` __proto__ ` is a  getter/setter for ` [[Prototype]] `, in other words, we can use ` __proto __ ` to access to  ` [[Prototype]] ` property of another object. Later, `Object.setPrototypeOf` and `Object.getPrototypeOf` were added and `__proto__` was replaced_ 
+> _` __proto__ ` is a  getter/setter for ` [[Prototype]] `, in other words, we can use ` __proto __ ` to access to  ` [[Prototype]] ` property of another object. Later, `Object.setPrototypeOf` and `Object.getPrototypeOf` were added_
 
 > _` .prototype ` is a constructor property (an object or null)  and adds properties or methods to an object._
+
+**Prototypal inheritance:**
+
+``__proto__``
+```
+let numbers = {
+    first: 'one',
+    second: 'two',
+}
+
+let favoriteNumbers = {
+    __proto__: numbers,
+    third: 'three'
+}
+
+let superNumbers = {
+    seventh: 'seven'
+};
+superNumbers.__proto__ = numbers;
+
+console.log(favoriteNumbers.first)   // one
+console.log(superNumbers.second)     // two
+```
+**Add new methods or new properties to objects constructors:**
+
+``.prototype``
+```
+                                         *convert function to an ES6 class
+function OfficeUser (name, group) {  |    class OfficeUser {     
+    this.name = name;                |        constructor(name, group) {
+    this.groupName = group;          |            this.name = name;
+}                                    |            this.groupName = group;
+                                     |          }
+                                     |     }
+
+OfficeUser.prototype.access = "yes";
+var manager = new OfficeUser("Bob", "office")
+console.log(manager.access)     // yes
+```
 
 [▲ Page Up](#javascript)
 
