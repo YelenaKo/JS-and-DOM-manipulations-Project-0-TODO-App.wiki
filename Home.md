@@ -15,6 +15,8 @@ _[ # ES6](#new-in-es6)_
 
 _[ # Closures and Execution Stack](#closures-and-execution-stack)_
 
+_[ # Objects](#objects)_ 
+
 _[ # Prototypes](#prototypes)_
 
 _[ # Functions](#functions)_
@@ -160,6 +162,60 @@ console.log(sum2)  // function three() {}
 console.log(sum3)  // 61
 
 ```
+[▲ Page Up](#javascript)
+
+## Objects
+
+#### Object constructor syntax
+
+`let obj = new Object();` 
+
+```
+                                                           | *convert function to an ES6 class
+function User(fName, lName) {                              | class User {
+    this.firstName = fName;                                |    constructor(fName, lName) {
+    this.lastName = lName;                                 |        this.firstName = fName;
+    this.info = () => {                                    |        this.lastName = lName;
+        console.log(this.firstName + " " +                 |        this.info = () => { 
+                    this.lastName)}                        |            console.log(this.firstName + " " +
+}                                                          |                        this.lastName)}   
+                                                           |    }                                 
+                                                           | }  
+let worker = new User("Bob", "Newman");
+
+worker.info();  // Bob Newman 
+```
+#### Object literal syntax
+
+`let obj = {};` 
+```
+let user = {     
+    firstName: "Bob",  
+    lastName: "Newman"        
+  };
+
+console.log(user.firstName+ " " + user.lastName)  // Bob Newman
+```
+### Using object methods:
+
+`Object.keys(obj)` – returns an array of keys
+
+`Object.values(obj)` – returns an array of values
+
+`Object.entries(obj)` – returns an array of [key, value] pairs
+```
+let user = {     
+    firstName: "Bob",  
+    lastName: "Newman"        
+  };
+
+console.log(Object.keys(user))     //  [ 'firstName', 'lastName' ]
+console.log(Object.values(user))   //  [ 'Bob', 'Newman' ]
+console.log(Object.entries(user))  //  [[ 'firstName', 'Bob' ], [ 'lastName', 'Newman' ]]
+```
+
+
+---
 [▲ Page Up](#javascript)
 
 ---
