@@ -345,6 +345,14 @@ let manager = new OfficeUser("Bob", "office")
 manager.access = true
 console.log(manager.access)    // true
 ```
+### .apply() .bind() .call()
+
+`Function.prototype.apply()`
+
+`Function.prototype.bind()`
+
+`Function.prototype.call()`
+
 
 [▲ Page Up](#javascript)
 
