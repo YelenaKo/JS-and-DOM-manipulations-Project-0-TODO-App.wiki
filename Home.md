@@ -15,6 +15,8 @@ _[ # ES6](#new-in-es6)_
 
 _[ # Closures and Execution Stack](#closures-and-execution-stack)_
 
+_[ # Arrays](#arrays)_ 
+
 _[ # Objects](#objects)_ 
 
 _[ # Prototypes](#prototypes)_
@@ -164,6 +166,62 @@ console.log(sum3)  // 61
 ```
 [▲ Page Up](#javascript)
 
+---
+## Arrays
+
+```
+let arr = new Array();
+let arr = [];
+```
+
+### Array methods:
+
+### .map()
+
+```
+array.map(function(item, index, array) {});
+```
+```
+let nums = [ 1, 2, 3 ];
+let n = nums.map((item, i, array) => {console.log(item * 2, i, array)});
+
+//output
+2 0 [ 1, 2, 3 ]
+4 1 [ 1, 2, 3 ]
+6 2 [ 1, 2, 3 ]
+```
+```
+let nums = [ 1, 2, 3 ];
+let n = nums.map(item => item );
+console.log(n) // [ 1, 2, 3 ]
+```
+```
+let users = [
+    {
+     room: 10,
+     key: 11,   
+    },
+    {
+     room: 20,
+     key: 22,   
+    },
+    {
+     room: 30,
+     key: 33,   
+    },      
+]
+
+users.map(( item ) => {console.log(item.room + " " + item.key)})
+
+//output
+10 11
+20 22
+30 33
+```
+
+[▲ Page Up](#javascript)
+
+---
 ## Objects
 
 #### Object constructor syntax
@@ -213,7 +271,27 @@ console.log(Object.keys(user))     //  [ 'firstName', 'lastName' ]
 console.log(Object.values(user))   //  [ 'Bob', 'Newman' ]
 console.log(Object.entries(user))  //  [[ 'firstName', 'Bob' ], [ 'lastName', 'Newman' ]]
 ```
+### Transforming object to array and using .map() array method
 
+`Object.entries(obj)` from object to array
+
+`Object.fromEntries(array)` from array to object
+
+
+```
+let users = {
+    user1: 10,
+    user2: 20,
+    user3: 30,
+};
+
+Object.entries(users).map(item => console.log(item[0] +": " + item[1]))
+
+// output:
+user1: 10
+user2: 20
+user3: 30
+```
 
 ---
 [▲ Page Up](#javascript)
