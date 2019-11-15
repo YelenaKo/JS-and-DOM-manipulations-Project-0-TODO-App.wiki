@@ -352,6 +352,20 @@ console.log(manager.access)    // true
 `function.prototype .call ( this, arg, arg  )` - arguments as a List
 
 `function.prototype .bind ()` - creates a new function that wraps the original function object
+```
+let numbers = {
+    first: 1,
+    second: 2,
+}
+
+function enumeration( nList ){ console.log( nList + this.first + ', ' + this.second)}
+
+enumeration .apply (numbers, ['The list of numbers is: '])    // The list of numbers is: 1, 2
+enumeration .call  (numbers,  'The list of numbers is: ' )    // The list of numbers is: 1, 2
+
+let favouriteNumbers = enumeration.bind(numbers, 'My favourite numbers are: ')
+favouriteNumbers()                                            // My favorite numbers are: 1, 2
+```
 
 
 
