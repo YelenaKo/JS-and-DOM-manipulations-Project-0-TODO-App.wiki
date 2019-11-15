@@ -4,7 +4,7 @@
 
 # JavaScript
 
-_[ # ES6](#new-in-es6)_
+_[ # New in ES6](#new-in-es6)_
 
    * _[let, const](#let-const)_
    * _[Default parameter values](#default-parameter-values)_
@@ -347,11 +347,12 @@ console.log(manager.access)    // true
 ```
 ### .apply() .bind() .call()
 
-`Function.prototype.apply()`
+`function.prototype .apply ( this, [arg, arg] )` - single Array or an Array Object
 
-`Function.prototype.bind()`
+`function.prototype .call ( this, arg, arg  )` - arguments as a List
 
-`Function.prototype.call()`
+`function.prototype .bind ()` - creates a new function that wraps the original function object
+
 
 
 [▲ Page Up](#javascript)
