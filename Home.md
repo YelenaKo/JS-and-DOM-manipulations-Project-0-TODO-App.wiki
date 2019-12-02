@@ -271,6 +271,7 @@ console.log(Object.keys(user))     //  [ 'firstName', 'lastName' ]
 console.log(Object.values(user))   //  [ 'Bob', 'Newman' ]
 console.log(Object.entries(user))  //  [[ 'firstName', 'Bob' ], [ 'lastName', 'Newman' ]]
 ```
+
 ### Transforming object to array and using .map() array method
 
 `Object.entries(obj)` from object to array
@@ -291,6 +292,31 @@ Object.entries(users).map(item => console.log(item[0] +": " + item[1]))
 user1: 10
 user2: 20
 user3: 30
+```
+
+`Object.values(obj)` – returns an array of values
+```
+let treats = {
+    pie:{
+        cost: 5, 
+        weight: 30 ,
+        max: 0
+    } ,
+    latte:{
+        cost: 3, 
+        weight: 15,
+        max: 0
+    }, 
+    macaron:{
+        cost: 1, 
+        weight: 3,
+        max: 0
+    } 
+}
+
+console.log( Object.values(treats).map(i => i.cost)) ) 
+
+ //[ 5, 3, 1 ]
 ```
 
 ---
