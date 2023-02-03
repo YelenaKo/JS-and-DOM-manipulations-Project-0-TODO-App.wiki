@@ -15,6 +15,8 @@ _[ # New in ES6](#new-in-es6)_
 
 _[ # Closures and Execution Stack](#closures-and-execution-stack)_
 
+_[ # Loop](#loop)_ 
+
 _[ # Arrays](#arrays)_ 
 
 _[ # Objects](#objects)_ 
@@ -164,10 +166,116 @@ console.log(sum2)  // function three() {}
 console.log(sum3)  // 61
 
 ```
+
+[▲ Page Up](#javascript)
+
+---
+## Loop
+  
+> _**for:**_
+```
+let stringOrArray = "go";
+
+for (let i = 0; i < stringOrArray.length; i++) {
+  console.log(stringOrArray[i])
+}
+```
+> _**for of:**_
+```
+let stringOrArray = "go";
+
+for (let i of stringOrArray){
+  console.log(i)
+}
+```
+> _**for in:**_ 
+```
+const object = {one: 1, two: 2, three: 3};
+
+for (const number in object) {  
+    console.log(object[number] + ' - ' + number);
+}
+Output:
+    // 1 - one
+    // 2 - two
+    // 3 - three
+```
+> _**forEach:**_
+```
+let array = [1, 2, 3];
+array.forEach(i => {
+  console.log(i)
+}); 
+```
+> _**while:**_ <br>
+   loops code as long as a condition is true
+```
+let stringOrArray = "go";
+let i = 0;
+
+while (i < stringOrArray.length) {
+  console.log(stringOrArray[i])
+  i++;
+}
+```
+> _**do {} while () :**_ <br>
+  will execute the code once, before checking the condition, then loops the code as long as a condition is true
+```
+let stringOrArray = "go";
+let i = 0;
+
+do {
+  console.log(stringOrArray[i]);
+  i++;
+} while (i < stringOrArray.length)
+```
+> _**map:**_
+```
+array.map(function(item, index, array) {});
+```
+```
+let nums = [ 1, 2, 3 ];
+let n = nums.map((item, i, array) => {console.log(item * 2, i, array)});
+
+//output
+2 0 [ 1, 2, 3 ]
+4 1 [ 1, 2, 3 ]
+6 2 [ 1, 2, 3 ]
+```
+```
+let nums = [ 1, 2, 3 ];
+let n = nums.map(item => item );
+console.log(n) // [ 1, 2, 3 ]
+```
+```
+let users = [
+    {
+     room: 10,
+     key: 11,   
+    },
+    {
+     room: 20,
+     key: 22,   
+    },
+    {
+     room: 30,
+     key: 33,   
+    },      
+]
+
+users.map(( item ) => {console.log(item.room + " " + item.key)})
+
+//output
+10 11
+20 22
+30 33
+```
 [▲ Page Up](#javascript)
 
 ---
 ## Arrays
+
+let arr = new Array();
 
 ```
 let arr = new Array();
