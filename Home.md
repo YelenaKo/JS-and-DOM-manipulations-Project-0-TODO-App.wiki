@@ -180,6 +180,15 @@ for (let i = 0; i < stringOrArray.length; i++) {
   console.log(stringOrArray[i])
 }
 ```
+> _**for () {if (){ break }}:**_
+```
+let stringOrArray = "string";
+
+for (let i = 0; i < stringOrArray.length; i++) {
+  if (i === 3 ) { break; }
+  console.log(stringOrArray[i])
+}
+```
 > _**for of:**_
 ```
 let stringOrArray = "go";
